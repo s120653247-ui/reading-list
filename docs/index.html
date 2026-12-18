@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>石小虎的作品集</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <p class="name">石小虎</p>
+    <button type="button" class="menu-toggle" aria-controls="site-nav" aria-expanded="false">選單</button>
+    <nav id="site-nav">
+      <a href="#about">關於我</a>
+      <a href="#works">作品</a>
+      <a href="#contact">聯絡我</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h1>關於我</h1>
+      <img class="avatar" src="images/photo.jpg" alt="石小虎抱著筆電寫程式">
+      <p>我在餐飲業工作，想轉職當前端工程師。</p>
+    </section>
+
+    <section id="works">
+      <h2>作品</h2>
+      <button type="button" class="filter">作品分類</button>
+      <button type="button" class="layout-toggle">改用清單</button>
+      <button type="button" class="add-work">新增作品</button>
+      <div class="works">
+        <section class="work schedule">
+          <h3>班表產生器</h3>
+          <p>把下週班表排成一張看得懂的表。</p>
+        </section>
+        <section class="work">
+          <h3>今日特餐</h3>
+          <p>讓客人用手機看今天的三道特餐。</p>
+        </section>
+        <section class="work">
+          <h3>交接備註</h3>
+          <p>把廚房交代的事留在同一頁。</p>
+        </section>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>聯絡我</h2>
+      <p>xiaohu@example.com</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>石小虎的作品集</p>
+    <button type="button" class="theme">切換深淺色</button>
+  </footer>
+  <script src="portfolio-js/scripts/main.js"></script>
+  <script src="portfolio-js/scripts/interactions.js"></script>
+</body>
+</html>
+
+

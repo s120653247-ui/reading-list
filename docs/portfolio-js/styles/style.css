@@ -1,0 +1,151 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  background-color: #F4F9FD;
+  color: #3B566C;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+h1 {
+  margin: 0;
+  color: #0F2C44;
+  font-size: 32px;
+}
+
+p {
+  margin: 0;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background-color: #155E93;
+  color: #F4F9FD;
+  font-size: 40px;
+  line-height: 96px;
+  text-align: center;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.name {
+  color: #0F2C44;
+}
+
+a {
+  color: #155E93;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 24px;
+  background-color: #155E93;
+  color: #F4F9FD;
+  font-size: 20px;
+  font-family: inherit;
+}
+
+button:hover {
+  background-color: #0F2C44;
+  color: #F4F9FD;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.works {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.work {
+  padding: 16px;
+  background-color: #E3F1FB;
+  border-radius: 16px;
+}
+
+.site-header, main, footer {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 24px;
+}
+
+.filter, .theme {
+  margin: 12px 0;
+  background-color: #A8D8F4;
+  color: #0F2C44;
+}
+
+@media (min-width: 768px) {
+  .works {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .work { flex: 1 1 40%; }
+  h1 { font-size: 40px; }
+  main { gap: 48px; }
+}
+
+@media (min-width: 1024px) {
+  .work { flex: 1 1 30%; }
+}
+
+.avatar { display: block; object-fit: cover; }
+button { cursor: pointer; }
+body.dark { background-color: #0F2C44; color: #F4F9FD; }
+body.dark h1, body.dark .name { color: #F4F9FD; }
+body.dark .work, body.dark a { background-color: #173D57; color: #F4F9FD; }
+
+/* 第 25、26 頁 */
+.works {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .works { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.works.is-list { grid-template-columns: 1fr; }
+.work[hidden] { display: none; }
+button:disabled { cursor: default; background-color: #52697B; }
+
+/* 第 27 頁 */
+.menu-toggle { display: none; }
+
+@media (width < 768px) {
+  .site-header { flex-wrap: wrap; }
+  .menu-toggle { display: inline-block; }
+  #site-nav { display: none; }
+  #site-nav.is-open {
+    display: flex;
+    flex-basis: 100%;
+    flex-direction: column;
+  }
+}
